@@ -1,7 +1,7 @@
 import type {
   Transaction,
   SettlementSummary,
-} from "../types/payment.types";
+} from "../types/payment.types.js";
 
 const MAX_FEE_PAISE = 50000;
 

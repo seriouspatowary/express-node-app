@@ -1,7 +1,7 @@
-import { BasePaymentGateway } from "./BasePaymentGateway";
-import { RazorpayGateway } from "./RazorpayGateway";
-import { StripeGateway } from "./StripeGateway";
-import type { PaymentProvider } from "../types/payment.types";
+import { BasePaymentGateway } from "./BasePaymentGateway.js";
+import { RazorpayGateway } from "./RazorpayGateway.js";
+import { StripeGateway } from "./StripeGateway.js";
+import type { PaymentProvider } from "../types/payment.types.js";
 
 export class PaymentFactory {
   static getGateway(

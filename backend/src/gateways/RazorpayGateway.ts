@@ -1,4 +1,4 @@
-import { BasePaymentGateway } from "./BasePaymentGateway";
+import { BasePaymentGateway } from "./BasePaymentGateway.js";
 
 export class RazorpayGateway extends BasePaymentGateway {
   calculateFee(amountInPaise: number): number {
